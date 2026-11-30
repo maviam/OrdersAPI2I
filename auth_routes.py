@@ -10,9 +10,7 @@ async def index():
 
 @auth_router.post("/register")
 async def register(name: str, email: str, password: str):
-    # Abrir uma sessão
-    Session = sessionmaker(bind=db)
-    session = Session()
+    
 
     # Saber se já tenho na tabela de utilizadores um utilizador
     # com este email
