@@ -27,3 +27,7 @@ alembic upgrade head
 # Dependências
 # É uma função que retorna uma valor que vai ser passada como parâmetro
 # para outra função.
+
+# Se der erro ao testar a password encriptada. Executar no terminal
+py -m pip uninstall passlib bcrypt
+py -m pip install passlib==1.7.4 bcrypt==4.0.1
