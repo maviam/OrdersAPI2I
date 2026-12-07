@@ -5,7 +5,7 @@ class UserSchema(BaseModel):
     name: str
     email: str
     password: str
-    active: Optional[bool]
+    active: Optional[bool] # bool or None
     admin: Optional[bool]
 
     # Conectar o schema ao SQL
@@ -17,3 +17,10 @@ class OrderSchema(BaseModel):
 
     class Config:
         from_attributes = True    
+
+class LoginSchema(BaseModel):
+    email: str
+    password: str
+
+    class Config:
+        from_attributes = True
